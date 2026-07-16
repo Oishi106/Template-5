@@ -57,7 +57,7 @@ export function Footer() {
 
           <div className="mt-8 flex flex-col items-center justify-between gap-4 border-t border-white/5 pt-6 sm:flex-row">
             <p className="text-xs text-ink-muted">
-              © {new Date().getFullYear()} {profile.name}. Designed & built with intent.
+              © {new Date().getFullYear()} Blueprint. All rights reserved.
             </p>
             <button
               onClick={scrollTop}
